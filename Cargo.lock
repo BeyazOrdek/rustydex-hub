@@ -2015,6 +2015,7 @@ name = "rustydex-hub"
 version = "0.1.0"
 dependencies = [
  "eframe",
+ "image",
  "serde",
  "serde_json",
  "ureq",
