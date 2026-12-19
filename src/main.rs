@@ -8,7 +8,7 @@ use eframe::egui;
 fn main() -> eframe::Result<()> {
     let viewport = egui::ViewportBuilder::default()
         .with_title("Rustydex Hub")
-        .with_inner_size([840.0, 440.0])
+        .with_inner_size([840.0, 535.0])
         .with_min_inner_size([660.0, 360.0]);
 
     let options = eframe::NativeOptions {

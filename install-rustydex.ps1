@@ -8,10 +8,11 @@ $apps = @(
     @{ Name = "rusty-photos.exe";     Src = Join-Path $root "rusty-photos\target\release\rusty-photos.exe" },
     @{ Name = "rusty-convert.exe";    Src = Join-Path $root "rusty-convert\target\release\rusty-convert.exe" },
     @{ Name = "rusty-downloader.exe"; Src = Join-Path $root "rusty-downloader\target\release\rusty-downloader.exe" },
+    @{ Name = "rusty-drop.exe";       Src = Join-Path $root "rusty-drop\target\release\rusty-drop.exe" },
     @{ Name = "rustydex-hub.exe";     Src = Join-Path $PSScriptRoot "target\release\rustydex-hub.exe" }
 )
 
-foreach ($n in @("rusty-photos","rusty-convert","rusty-downloader","rustydex-hub")) {
+foreach ($n in @("rusty-photos","rusty-convert","rusty-downloader","rusty-drop","rustydex-hub")) {
     Get-Process -Name $n -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 }
 Start-Sleep -Milliseconds 300
@@ -31,6 +32,7 @@ $versions = @{
         "rusty-photos"     = "v0.2.0"
         "rusty-convert"    = "v0.1.0"
         "rusty-downloader" = "v0.1.0"
+        "rusty-drop"       = "v0.1.0"
     }
 } | ConvertTo-Json -Depth 3
 Set-Content -Path (Join-Path $installDir "versions.json") -Value $versions -Encoding UTF8

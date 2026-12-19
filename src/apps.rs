@@ -53,6 +53,17 @@ pub const APPS: &[AppDef] = &[
         dev_path: r"C:\Users\PC\Desktop\AI-Project\rusty-downloader\target\release\rusty-downloader.exe",
         default_version: "v0.1.0",
     },
+    AppDef {
+        id: "rusty-drop",
+        name: "Rusty Drop",
+        description: "Aynı Wi-Fi'de QR kodla PC ↔ Telefon kablosuz, sıfır kurulum dosya paylaşımı.",
+        glyph: "⇄",
+        rgb: (45, 212, 191),
+        repo: "BeyazOrdek/rusty-drop",
+        exe_name: "rusty-drop.exe",
+        dev_path: r"C:\Users\PC\Desktop\AI-Project\rusty-drop\target\release\rusty-drop.exe",
+        default_version: "v0.1.0",
+    },
 ];
 
 pub fn install_dir() -> PathBuf {
